@@ -1,0 +1,27 @@
+{
+  "tg_bot_token": "ВАШ_ТОКЕН_ОТ_BOTFATHER",
+  "_comment_llm": "LLM-бэкенды задаются переменными окружения (см. README). В config.json они НЕ хранятся — это небезопасно. Можно перечислить здесь только поля для подсказки, бот их не читает.",
+  "llm_env_hint": {
+    "RG_LLM_BASE_URL": "https://api.z.ai/api/paas/v4",
+    "RG_LLM_API_KEY": "ВАШ_LLM_API_KEY",
+    "RG_LLM_MODEL": "glm-4.6"
+  },
+  "explainer_env_hint": {
+    "_comment": "опционально: если хотите, чтобы объяснитель работал на другом endpoint, чем генератор",
+    "RG_EXPLAINER_BASE_URL": "https://api.z.ai/api/paas/v4",
+    "RG_EXPLAINER_API_KEY": "ВАШ_LLM_API_KEY",
+    "RG_EXPLAINER_MODEL": "glm-4.6"
+  },
+  "qa_env_hint": {
+    "_comment": "опционально: отдельный endpoint для QA-ветви (/ask, /how, /explain); иначе RG_EXPLAINER_*, затем RG_LLM_*",
+    "RG_QA_BASE_URL": "https://api.z.ai/api/paas/v4",
+    "RG_QA_API_KEY": "ВАШ_LLM_API_KEY",
+    "RG_QA_MODEL": "glm-4.6"
+  },
+  "embed_env_hint": {
+    "_comment": "опционально: эмбеддинги для RAG-базы знаний (/embeddings); иначе RG_LLM_* и модель RG_LLM_EMBED_MODEL; без них — офлайн TF-IDF",
+    "RG_EMBED_BASE_URL": "https://api.z.ai/api/paas/v4",
+    "RG_EMBED_API_KEY": "ВАШ_LLM_API_KEY",
+    "RG_EMBED_MODEL": "embedding-3"
+  }
+}
